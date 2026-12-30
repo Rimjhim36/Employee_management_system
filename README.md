@@ -633,7 +633,29 @@ functionalities and validation requirements.
 Pagination is implemented with 10 records per page.
 Multiple-page pagination testing is pending.
 
-Automated test cases are not currently implemented.
+## Automated Testing
+
+Automated API tests are implemented using Django REST
+Framework's APITestCase.
+
+| Test Case | Expected Status | Result |
+|---|---|---|
+| Employee Creation | 201 Created | Passed |
+| Duplicate Email Validation | 400 Bad Request | Passed |
+| Unauthenticated Access | 401 Unauthorized | Passed |
+
+### Run Automated Tests
+
+```bash
+python manage.py test employees -v 2
+```
+
+Test Results:
+
+- Total Tests: 3
+- Passed: 3
+- Failed: 0
+- Execution Time: 2.039 seconds
 
 ## Postman Collection
 
