@@ -41,37 +41,37 @@ Employee_Management_System/
 
 └── Backend/
     ├── accounts/
-    |   
+    |   |
     │   ├── models.py
-    |
+    |   |
     │   ├── serializers.py
-    |
+    |   |
     │   ├── views.py
-    |
+    |   |
     │   ├── urls.py
-    |
+    |   |
     │   └── admin.py
-    |
+    |   
     ├── employees/
-    |
+    |   |
     │   ├── models.py
-    |
+    |   |
     │   ├── serializers.py
-    |
+    |   |
     │   ├── views.py
-    |
+    |   |
     │   ├── urls.py
-    |
+    |   |
     │   └── admin.py
     |
     ├── employee_management/
-    |
+    |   |
     │   ├── settings.py
-    |
+    |   |
     │   ├── urls.py
-    |
+    |   |
     │   ├── asgi.py
-    |
+    |   |
     │   └── wsgi.py
     |
     ├── manage.py
