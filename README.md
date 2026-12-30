@@ -37,50 +37,30 @@ employee records securely.
 
 ## Project Structure
 
-Employee_Management_System/
-
-└── Backend/
-    ├── accounts/
-    |   |
-    │   ├── models.py
-    |   |
-    │   ├── serializers.py
-    |   |
-    │   ├── views.py
-    |   |
-    │   ├── urls.py
-    |   |
-    │   └── admin.py
-    |   
-    ├── employees/
-    |   |
-    │   ├── models.py
-    |   |
-    │   ├── serializers.py
-    |   |
-    │   ├── views.py
-    |   |
-    │   ├── urls.py
-    |   |
-    │   └── admin.py
-    |
-    ├── employee_management/
-    |   |
-    │   ├── settings.py
-    |   |
-    │   ├── urls.py
-    |   |
-    │   ├── asgi.py
-    |   |
-    │   └── wsgi.py
-    |
-    ├── manage.py
-    |
-    ├── requirements.txt
-    |
-    ├── .gitignore
-    |
-    └── README.md
+```text
+Employee_management_system/
+├── accounts/
+│   ├── models.py
+│   ├── serializers.py
+│   ├── views.py
+│   ├── urls.py
+│   └── admin.py
+├── employees/
+│   ├── models.py
+│   ├── serializers.py
+│   ├── views.py
+│   ├── urls.py
+│   └── admin.py
+├── employee_management/
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+├── manage.py
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
 
 ## Installation and Setup
 
