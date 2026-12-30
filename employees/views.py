@@ -67,7 +67,7 @@ def all_employees(request):
             designation__iexact=designation
         )
 
-    # Pagination krne ke liye
+    # For pagination
     paginator = PageNumberPagination()
     paginator.page_size = 10
 
@@ -86,7 +86,6 @@ def all_employees(request):
 @api_view(["POST"])
 @permission_classes([IsAdminUser])
 def create_employee(request):
-    # Existing POST wala code yahan rakho 
     # elif request.method == "POST":
         serializer = EmployeeSerializers(data=request.data)
         if serializer.is_valid():

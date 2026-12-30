@@ -8,7 +8,8 @@ def home(request):
         "message": "Welcome to Employee Management System",
         "endpoints": {
             "admin": "/admin/",
-            "employees": "/api/employees/"
+            "employees": "/api/v1/employees/",
+            "accounts":"api/v1/accounts"
         }
     }, status=200)
 
