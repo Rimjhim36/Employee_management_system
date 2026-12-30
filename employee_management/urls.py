@@ -22,5 +22,6 @@ urlpatterns = [
     path("", home, name="home"),
     path('admin/', admin.site.urls),
     path('api/v1/employees/', include('employees.urls')),
-
+    path('api/v1/accounts/', include('accounts.urls')),
+    
 ]
